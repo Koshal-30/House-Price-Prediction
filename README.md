@@ -1,91 +1,150 @@
-# House-Price-Prediction
-House Price Prediction – Model Notebook
-This notebook contains the complete end-to-end machine learning workflow for predicting house prices using structured housing data.
+#  House Price Prediction  
+### End-to-End Machine Learning Regression Project
 
-It includes data preprocessing, feature engineering, model training, hyperparameter tuning, and evaluation using regularized regression models.
-To build a robust regression model that predicts house prices accurately while handling:
+This project builds a machine learning model to predict house prices using structured housing data.
 
-Missing values
+The notebook demonstrates a complete ML workflow including:
 
-Categorical variables
+- Data preprocessing  
+- Feature engineering  
+- Regularization techniques  
+- Hyperparameter tuning  
+- Model evaluation  
 
-Feature scaling
+---
 
-Multicollinearity
+##  Objective
 
-Overfitting
+To build an accurate regression model while properly handling:
 
-The notebook emphasizes proper ML pipeline usage and regularization techniques.
+- Missing values  
+- Categorical variables  
+- Feature scaling  
+- Multicollinearity  
+- Overfitting  
 
-Dataset Overview
-The dataset consists of housing-related features such as:
+The project emphasizes production-style ML pipelines and regularization for better generalization.
 
-Lot Area
+---
 
-Overall Quality
+##  Dataset Overview
 
-Year Built
+The dataset contains property-related features such as:
 
-Number of Rooms
+- Lot Area  
+- Overall Quality  
+- Year Built  
+- Number of Rooms  
+- Neighborhood  
+- Garage & Basement features  
+- Other structural attributes  
 
-Neighborhood
+**Target Variable:**
 
-Garage & Basement features
+```python
+SalePrice
+```
 
-And other structural attributes
+---
 
-Target variable:SalePrice
+##  Workflow Inside the Notebook
 
-Workflow Inside the Notebook
-1️⃣ Data Cleaning & Exploration
-Identified missing values
+### 1 Data Cleaning & Exploration
+- Identified and handled missing values  
+- Verified data types  
+- Performed exploratory analysis  
+- Managed skewness where required  
 
-Checked data types
+---
 
-Basic exploratory analysis
+### 2 Preprocessing Pipeline
 
-Handled skewness where necessary
+Implemented using:
 
-Preprocessing Pipeline
-Used ColumnTransformer and Pipeline from Scikit-learn to ensure:
+- `ColumnTransformer`
+- `Pipeline`
+- `Scikit-learn`
 
-Numerical features → Imputation + Scaling
+#### Numerical Features
+- Imputation  
+- Feature scaling  
 
-Categorical features → Encoding
+#### Categorical Features
+- Encoding  
 
-Clean separation of preprocessing & model training
+This structured approach:
+- Prevents data leakage  
+- Keeps preprocessing separate from model training  
+- Makes the workflow production-ready  
 
-This approach makes the workflow production-ready and prevents data leakage.
+---
 
-Models Implemented
-Linear Regression
+##  Models Implemented
 
+- **Linear Regression**
+- **Lasso Regression (L1 Regularization)**
 
-Lasso Regression (L1 Regularization)
+###  Hyperparameter Tuning
 
-Hyperparameter tuning was performed using:GridSearchCV
+Performed using:
 
-Regularization Concept Used
-Lasso (L1 Penalty)
-Shrinks coefficients
+```python
+GridSearchCV
+```
 
-Can eliminate irrelevant features
+---
 
-Performs automatic feature selection
-Model Evaluation Metrics
+##  Regularization Used
+
+### Lasso (L1 Penalty)
+
+- Shrinks coefficients  
+- Eliminates irrelevant features  
+- Performs automatic feature selection  
+- Helps reduce overfitting  
+
+---
+
+##  Model Evaluation
+
 Models were evaluated using:
 
-R² Score
+- R² Score  
+- Mean Squared Error (MSE)  
+- Cross-validation performance  
 
-Mean Squared Error (MSE)
+Final model selection was based on comparative performance analysis.
 
-Cross-validation performance
+---
 
-Model comparison was performed to determine the best-performing approach.
+##  Tech Stack
 
+- Python  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Seaborn  
+- Scikit-learn  
+- Jupyter Notebook  
 
+---
 
+##  Key Takeaways
 
+- Clean ML architecture using pipelines  
+- Practical implementation of regularization  
+- Hyperparameter tuning using GridSearchCV  
+- Strong foundation in regression modeling  
 
+---
 
+##  Project Value
 
+This project demonstrates:
+
+- Applied machine learning fundamentals  
+- Proper preprocessing methodology  
+- Model comparison & optimization  
+- Production-aware coding practices  
+
+It serves as a solid foundational ML project suitable for internships and entry-level AI roles.
